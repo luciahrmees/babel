@@ -96,6 +96,7 @@ Open [Brazil’s timeline](https://babel.ac/constitution/brazil) and search for 
 
 - [Constitutional sources and methods](docs/CONSTITUTIONS.md) distinguish individual amendments from changes observed between two coded texts. A correlation with development or taxation cannot establish what an amendment caused.
 - [Readings](docs/READINGS.md) compare specific copies and printed texts. The continuous Greek is a normalized exercise. The manuscript viewer includes scans from John, Matthew and Mark. No surviving manuscript can give direct access to an author's first draft or a first reader's experience.
+- [Which copying errors survived?](docs/SCRIBAL-ERRORS.md) compares slips that scribes caught with slips they left in early Greek manuscripts. It found no clear difference in how well they fit the sentence.
 - [History](history.md) separates milestones from modern electronic editions. [Lexicon](lexicon.md) records alternative interpretations and compares dictionary entries from 1828 and today.
 - [Sources and licenses](docs/SOURCES.md) document text, images, fonts, model and transformations. [Method](docs/METHOD.md) describes the calculations, known mistakes and a protocol for independent review.
 - The Bible translation study is a purposive pilot. It cannot date a doctrinal shift, measure its prevalence, reconstruct a family tree or establish a translator’s motives. The examples, glosses and annotations were assembled with AI assistance. They await independent specialist review.

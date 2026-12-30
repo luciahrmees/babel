@@ -4185,6 +4185,11 @@ Read [the method](docs/METHOD.md) and [rebuild instructions](README.md#reproduce
 - [research/review/key.json](research/review/key.json)
 - [research/review/packets.jsonl](research/review/packets.jsonl)
 
+- [research/scribal-errors/PLAN.md](research/scribal-errors/PLAN.md)
+- [research/scribal-errors/events.tsv](research/scribal-errors/events.tsv)
+- [research/scribal-errors/omissions.tsv](research/scribal-errors/omissions.tsv)
+- [research/scribal-errors/results.json](research/scribal-errors/results.json)
+
 - [scripts/almeida.py](scripts/almeida.py)
 - [scripts/appointments.py](scripts/appointments.py)
 - [scripts/atlas.py](scripts/atlas.py)
@@ -4240,6 +4245,7 @@ Read [the method](docs/METHOD.md) and [rebuild instructions](README.md#reproduce
 - [scripts/refresh_parishes.py](scripts/refresh_parishes.py)
 - [scripts/review_queue.py](scripts/review_queue.py)
 - [scripts/roster.py](scripts/roster.py)
+- [scripts/scribal_errors.py](scripts/scribal_errors.py)
 - [scripts/voice.py](scripts/voice.py)
 
 - [tests/branches.cjs](tests/branches.cjs)
@@ -4262,6 +4268,7 @@ Read [the method](docs/METHOD.md) and [rebuild instructions](README.md#reproduce
 - [tests/path.cjs](tests/path.cjs)
 - [tests/player.cjs](tests/player.cjs)
 - [tests/religions.cjs](tests/religions.cjs)
+- [tests/scribal_errors.py](tests/scribal_errors.py)
 - [tests/speech.mjs](tests/speech.mjs)
 - [tests/theme.cjs](tests/theme.cjs)
 - [tests/timelines.cjs](tests/timelines.cjs)
@@ -4272,6 +4279,10 @@ Read [the method](docs/METHOD.md) and [rebuild instructions](README.md#reproduce
 
 [docs/SOURCES.md](docs/SOURCES.md)
 
+- [Center for New Testament Restoration](https://github.com/Center-for-New-Testament-Restoration/transcriptions/tree/97ed2359ff0dd785641ff013f1481117d1b77105)
+- [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+- [Swete’s Septuagint](https://github.com/nathans/lxx-swete/tree/26bad3eb42bba98471d154c954e36a6f30a0279d)
+- [Open Apostolic Fathers](https://github.com/jtauber/apostolic-fathers/tree/a07f9207902d2a7a88aa3e7c8fb3671d7ef6f0ff)
 - [Institute for New Testament Textual Research, Münster](https://www.uni-muenster.de/INTF/Genealogical_method.html)
 - [CBGM introduction](https://www.uni-muenster.de/INTF/en/forschung/cbgm/index.html)
 - [CC BY 4.0](https://sblgnt.com/license/)
@@ -4299,7 +4310,6 @@ Read [the method](docs/METHOD.md) and [rebuild instructions](README.md#reproduce
 - [PorBLivre](https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=PorBLivre)
 - [PorNVA](https://crosswire.org/sword/modules/ModInfo.jsp?modName=PorNVA)
 - [Bíblia NVA](https://www.biblianva.com.br/)
-- [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 - [Wikisource contributors](https://en.wikisource.org/wiki/Bible_%28Wycliffe%29)
 - [Almeida](https://crosswire.org/sword/modules/ModInfo.jsp?modName=PorAlmeida1911)
 - [text source](https://sites.google.com/site/manuscript4u/download)

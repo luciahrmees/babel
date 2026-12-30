@@ -1,0 +1,448 @@
+{
+ "main": {
+  "caught": 284,
+  "kept": 1569,
+  "difference": 0.6567,
+  "interval": [
+   -0.5792,
+   1.8127
+  ],
+  "p": 0.2325
+ },
+ "frequency part": {
+  "caught": 284,
+  "kept": 1569,
+  "difference": 0.2779,
+  "interval": [
+   -0.1282,
+   0.6935
+  ]
+ },
+ "context part": {
+  "caught": 284,
+  "kept": 1569,
+  "difference": 0.3788,
+  "interval": [
+   -0.7472,
+   1.4193
+  ]
+ },
+ "same sample as placebo A": {
+  "caught": 267,
+  "kept": 1472,
+  "difference": 0.6734,
+  "interval": [
+   -0.5528,
+   1.8817
+  ]
+ },
+ "placebo A: neighbour words": {
+  "caught": 267,
+  "kept": 1472,
+  "difference": 0.6928,
+  "interval": [
+   -0.5119,
+   1.8346
+  ]
+ },
+ "placebo B: another sentence": {
+  "caught": 284,
+  "kept": 1569,
+  "difference": -0.1642,
+  "interval": [
+   -0.4471,
+   0.1056
+  ]
+ },
+ "all error sizes": {
+  "caught": 552,
+  "kept": 3984,
+  "difference": 1.7658,
+  "interval": [
+   0.8592,
+   2.6803
+  ]
+ },
+ "trained without the New Testament": {
+  "caught": 284,
+  "kept": 1569,
+  "difference": 0.2445,
+  "interval": [
+   -0.7121,
+   1.1483
+  ]
+ },
+ "synoptic Gospels held out together": {
+  "caught": 284,
+  "kept": 1569,
+  "difference": 0.4905,
+  "interval": [
+   -0.5963,
+   1.5409
+  ]
+ },
+ "no damaged letters": {
+  "caught": 257,
+  "kept": 1542,
+  "difference": 0.848,
+  "interval": [
+   -0.4998,
+   2.1089
+  ]
+ },
+ "within manuscript and book": {
+  "caught": 284,
+  "kept": 1569,
+  "difference": 0.4517,
+  "interval": [
+   -0.8159,
+   1.4751
+  ]
+ },
+ "words of three letters or more": {
+  "caught": 210,
+  "kept": 1158,
+  "difference": 0.2114,
+  "interval": [
+   -1.2598,
+   1.6066
+  ]
+ },
+ "stricter spelling": {
+  "caught": 256,
+  "kept": 1344,
+  "difference": 0.5625,
+  "interval": [
+   -0.8181,
+   1.8349
+  ]
+ },
+ "with Codex Bezae": {
+  "caught": 324,
+  "kept": 2360,
+  "difference": 1.0688,
+  "interval": [
+   -0.0314,
+   2.1423
+  ]
+ },
+ "without 01": {
+  "caught": 202,
+  "kept": 1238,
+  "difference": 0.0759,
+  "interval": [
+   -1.4101,
+   1.5423
+  ]
+ },
+ "without 02": {
+  "caught": 226,
+  "kept": 1330,
+  "difference": 0.8983,
+  "interval": [
+   -0.5783,
+   2.178
+  ]
+ },
+ "without P66": {
+  "caught": 234,
+  "kept": 1544,
+  "difference": 0.2318,
+  "interval": [
+   -1.1308,
+   1.515
+  ]
+ },
+ "without P46": {
+  "caught": 257,
+  "kept": 1429,
+  "difference": 0.8883,
+  "interval": [
+   -0.5164,
+   2.1221
+  ]
+ },
+ "without 03": {
+  "caught": 263,
+  "kept": 1394,
+  "difference": 0.8017,
+  "interval": [
+   -0.4261,
+   2.0008
+  ]
+ },
+ "without P75": {
+  "caught": 270,
+  "kept": 1513,
+  "difference": 0.7875,
+  "interval": [
+   -0.451,
+   1.991
+  ]
+ },
+ "without P72": {
+  "caught": 271,
+  "kept": 1541,
+  "difference": 0.6008,
+  "interval": [
+   -0.6285,
+   1.8587
+  ]
+ },
+ "without 032": {
+  "caught": 274,
+  "kept": 1339,
+  "difference": 0.851,
+  "interval": [
+   -0.3794,
+   2.0606
+  ]
+ },
+ "without P47": {
+  "caught": 280,
+  "kept": 1553,
+  "difference": 0.5596,
+  "interval": [
+   -0.678,
+   1.788
+  ]
+ },
+ "only 01": {
+  "caught": 82,
+  "kept": 331,
+  "difference": 1.8916,
+  "interval": [
+   -0.2678,
+   3.9865
+  ]
+ },
+ "only 02": {
+  "caught": 58,
+  "kept": 239,
+  "difference": -0.1653,
+  "interval": [
+   -2.4082,
+   2.3034
+  ]
+ },
+ "only P66": {
+  "caught": 50,
+  "kept": 25,
+  "difference": 5.47,
+  "interval": [
+   2.8187,
+   8.185
+  ]
+ },
+ "only P46": {
+  "caught": 27,
+  "kept": 140,
+  "difference": -1.2144,
+  "interval": [
+   -4.6212,
+   1.9704
+  ]
+ },
+ "only 03": {
+  "caught": 21,
+  "kept": 175,
+  "difference": -0.7879,
+  "interval": [
+   -5.7225,
+   4.1452
+  ]
+ },
+ "only P75": {
+  "caught": 14,
+  "kept": 56,
+  "difference": -1.613,
+  "interval": [
+   -4.5316,
+   1.5094
+  ]
+ },
+ "only P72": {
+  "caught": 13,
+  "kept": 28,
+  "difference": 1.8931,
+  "interval": [
+   -1.8591,
+   5.8793
+  ]
+ },
+ "only 032": {
+  "caught": 10,
+  "kept": 230,
+  "difference": -3.3145,
+  "interval": [
+   -11.0754,
+   3.9837
+  ]
+ },
+ "only P47": {
+  "caught": 4,
+  "kept": 16,
+  "difference": 6.7908,
+  "interval": [
+   1.6015,
+   15.8236
+  ]
+ },
+ "harder reading rule": {
+  "caught": {
+   "errors": 284,
+   "right": 0.3099,
+   "interval": [
+    0.2593,
+    0.3608
+   ],
+   "ranked": 267,
+   "rank": 0.7865,
+   "rank_interval": [
+    0.7528,
+    0.8182
+   ]
+  },
+  "kept": {
+   "errors": 1569,
+   "right": 0.3435,
+   "interval": [
+    0.3199,
+    0.3681
+   ],
+   "ranked": 1472,
+   "rank": 0.7804,
+   "rank_interval": [
+    0.7647,
+    0.7954
+   ]
+  }
+ },
+ "added after seeing the results": {
+  "rank in another sentence": 0.7531,
+  "rank gained from its own sentence": 0.0282,
+  "interval": [
+   0.0182,
+   0.0379
+  ],
+  "mean gain of errors": -4.1324,
+  "mean gain of neighbour words": -9.1764,
+  "easier share, kept minus caught": {
+   "difference": 0.0269,
+   "p": 0.4216,
+   "interval": [
+    -0.0404,
+    0.0949
+   ]
+  },
+  "main, without common spelling habits": {
+   "kept": 1440,
+   "difference": 0.95,
+   "interval": [
+    -0.3424,
+    2.1079
+   ]
+  },
+  "log2 frequency of error over reference, caught": {
+   "mean": -0.7676,
+   "interval": [
+    -1.1294,
+    -0.4172
+   ]
+  },
+  "log2 frequency of error over reference, kept": {
+   "mean": -0.2913,
+   "interval": [
+    -0.442,
+    -0.1455
+   ]
+  },
+  "rule right, trained without the New Testament": 0.3513,
+  "rule right by letters changed": {
+   "1": {
+    "errors": 1853,
+    "right": 0.3384,
+    "interval": [
+     0.316,
+     0.3609
+    ]
+   },
+   "2": {
+    "errors": 1274,
+    "right": 0.4184,
+    "interval": [
+     0.3895,
+     0.447
+    ]
+   },
+   "3": {
+    "errors": 638,
+    "right": 0.5157,
+    "interval": [
+     0.4758,
+     0.5566
+    ]
+   },
+   "4 or more": {
+    "errors": 771,
+    "right": 0.4812,
+    "interval": [
+     0.4478,
+     0.5184
+    ]
+   }
+  }
+ },
+ "known 1: nonsense is caught more": {
+  "P66": {
+   "nonwords": {
+    "errors": 101,
+    "caught": 0.802
+   },
+   "real words": {
+    "errors": 160,
+    "caught": 0.6125
+   }
+  },
+  "all but 05": {
+   "nonwords": {
+    "errors": 2238,
+    "caught": 0.1783
+   },
+   "real words": {
+    "errors": 4536,
+    "caught": 0.1217
+   }
+  }
+ },
+ "known 2: omitted and added words": {
+  "P45": [
+   63,
+   5
+  ],
+  "P46": [
+   393,
+   168
+  ],
+  "P47": [
+   24,
+   7
+  ],
+  "P66": [
+   121,
+   78
+  ],
+  "P72": [
+   71,
+   48
+  ],
+  "P75": [
+   67,
+   24
+  ],
+  "05": [
+   2981,
+   3784
+  ]
+ }
+}

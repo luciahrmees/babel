@@ -371,7 +371,7 @@ def catalog():
         add("**"+e['date']['en']+" · "+e['title']['en']+"**\n\n"+"\n".join("- "+link(s["title"],s["url"]) for s in e["sources"]))
     add("## Analysis and reproducibility")
     add("Read [the method](docs/METHOD.md) and [rebuild instructions](README.md#reproduce-the-research). The machine suggestions and editorial alignments are separate. See also [the introduction](public/Babel.mp4), [film references](film/README.md), [captions](film/Babel.pt-BR.srt) and [renderer](film/render.cjs).")
-    for folder,pattern in [("data","*.json"),("research/review","*"),("scripts","*.py"),("tests","*.*")]:
+    for folder,pattern in [("data","*.json"),("research/review","*"),("research/scribal-errors","*"),("scripts","*.py"),("tests","*.*")]:
         files = sorted((ROOT / folder).glob(pattern))
         if folder=="data":
             files += [ROOT / "data/alignments.tsv",ROOT / "lexicon.json",ROOT / "witnesses.json",ROOT / "history.json"]
